@@ -22,3 +22,8 @@ print("ilosc:",list.count(3))   #count()3 # ilosc powtarzajacych sie w liscie w 
 ```
 l=["a","b","c",1]
 print(lista.index("c")    # zwraca pozycje w tym przykladzie pozycja jest 2 
+```
+### usuwanie elementu z listy 
+```
+ l.remove("f") #usuwa pierwsze wystepnie f !!!
+```
