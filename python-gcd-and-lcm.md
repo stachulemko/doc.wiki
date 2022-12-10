@@ -25,3 +25,12 @@ def lcm_list(l):
   """
   return reduce(lcm, l, 1)
 ```
+def nwd(a, b):
+  while b != 0:
+  pom = b; b = a % b; a = pom
+  return a
+def nww(a, b):
+  return a * b // nwd(a, b)
+
+m = nww(nww(m1, m2), m3)
+```
