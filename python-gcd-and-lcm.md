@@ -25,6 +25,7 @@ def lcm_list(l):
   """
   return reduce(lcm, l, 1)
 ```
+```
 def nwd(a, b):
   while b != 0:
   pom = b; b = a % b; a = pom
