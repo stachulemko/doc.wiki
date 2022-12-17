@@ -28,4 +28,10 @@ print(lista.index("c")    # zwraca pozycje w tym przykladzie pozycja jest 2
 ```
  l.remove("f") #usuwa pierwsze wystepnie f !!!
 ```
+### list Slicing
+```
+listname[start_index : end_index : step] - wzor 
+end index ostatniego elementu który już nie wchodzi wycinka 
+```
+
 
