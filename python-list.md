@@ -55,5 +55,13 @@ print(my_list[::-1])
 print(my_list[3:])
 # Output [7.5, 'Emma']
 ```
+### Adding elements to the list
+```
+append() function add item to the last place 
+list.append("kupa")
+
+insert(position,elemnt) --- fuction add element on the position 
+list.insert(3, [25, 50, 75])
+```
 
 
