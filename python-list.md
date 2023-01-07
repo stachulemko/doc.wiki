@@ -62,6 +62,10 @@ list.append("kupa")
 
 insert(position,elemnt) --- fuction add element on the position 
 list.insert(3, [25, 50, 75])
+
+```
+### function del 
+``` usuwa element z listy jak i ze stringow 
 ```
 
 
