@@ -27,5 +27,5 @@ d.del("a")
 ```
 for klucz in keys(d):  #po kluczach
 for val in d.values() : #po wartosciach
-for i in d.items():     #iterowanie po parach
+for key,val in d.items():     #iterowanie po parach
 ```
