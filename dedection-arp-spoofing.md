@@ -1,3 +1,4 @@
+'''
 # Implementing ARP Spoof Attack Detection Using Scapy
  
 # import modules
@@ -37,3 +38,4 @@ def process_sniffed_packet(packet):
  
 # machine interface is "eth0", sniffing the interface
 sniff("eth0")
+'''
