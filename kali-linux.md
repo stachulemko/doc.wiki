@@ -24,7 +24,7 @@ P E N ---- T E S T E R
 7 APPLICATION - HTTP , SMTP 
 ```
 ### dos atack 
-'''
+```
 1 "msfconsole"
 2 "slowloris"
 3 "use 0"
@@ -32,4 +32,5 @@ P E N ---- T E S T E R
 5 "set rhost IP "
 6 "set sockets ? "
 7 "set delay ? " 
-'''
+```
+
