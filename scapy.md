@@ -1,0 +1,21 @@
+###wysyłanie wiadomości za pomocą scapy do serwera netcat
+```
+from scapy.all import IP, TCP, send
+
+# Dane konfiguracyjne
+src_ip = "Twoj_Adres_IP"
+dst_ip = "Adres_IP_Serwera"
+src_port = 12345  # Twój numer portu źródłowego
+dst_port = 8888   # Numer portu docelowego serwera Netcat
+message = "Hello, serwer Netcat!"
+
+# Tworzenie pakietu IP i TCP
+ip_packet = IP(src=src_ip, dst=dst_ip)
+tcp_packet = TCP(sport=src_port, dport=dst_port)
+
+# Składanie pakietu wraz z wiadomością
+full_packet = ip_packet / tcp_packet / message.encode()
+
+# Wysyłanie pakietu
+send(full_packet)
+```
