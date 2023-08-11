@@ -19,7 +19,7 @@ full_packet = ip_packet / tcp_packet / message.encode()
 # Wysyłanie pakietu
 send(full_packet)
 ```
-###Wysyłanie pakietu 
+### Wysyłanie pakietu 
 ```
 from scapy.all import IP, ICMP, send
 
@@ -31,7 +31,7 @@ send(packet)
 
 print(f"Sent ICMP packet from {src_ip} to {dst_ip}")
 ```
-###Funkcje wysyłania 
+### Funkcje wysyłania 
 ```
 sr() - The sr() function is for sending packets and receiving answers. The function returns
 a couple of packet and answers, and the unanswered packets.
