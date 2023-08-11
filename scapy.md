@@ -31,3 +31,13 @@ send(packet)
 
 print(f"Sent ICMP packet from {src_ip} to {dst_ip}")
 ```
+###Funkcje wysyłania 
+```
+sr() - The sr() function is for sending packets and receiving answers. The function returns
+a couple of packet and answers, and the unanswered packets.
+
+sr1() - This function is a variant that only returns one packet that answered the sent
+packet (or the packet set) sent.
+
+srp() - The function srp() does the same for layer 2 packets (Ethernet, 802.3, etc)
+```
