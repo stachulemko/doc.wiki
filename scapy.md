@@ -41,3 +41,8 @@ packet (or the packet set) sent.
 
 srp() - The function srp() does the same for layer 2 packets (Ethernet, 802.3, etc)
 ```
+### wysyłanie na dany port
+```
+dport=23 - A TCP packet needs a destination, so you can use dport to specify one and I've chosen
+port 23 (Telnet) as my example.
+```
