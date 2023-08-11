@@ -19,3 +19,15 @@ full_packet = ip_packet / tcp_packet / message.encode()
 # Wysyłanie pakietu
 send(full_packet)
 ```
+###Wysyłanie pakietu 
+```
+from scapy.all import IP, ICMP, send
+
+src_ip = "192.168.1.48"
+dst_ip = "192.168.1.46"
+
+packet = IP(src=src_ip, dst=dst_ip, ttl=128) / ICMP() / "HelloWorld"
+send(packet)
+
+print(f"Sent ICMP packet from {src_ip} to {dst_ip}")
+```
