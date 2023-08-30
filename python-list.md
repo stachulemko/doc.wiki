@@ -101,5 +101,9 @@ names_uppercase = [*names_map]
 # Print the list created above
 print(names_uppercase)
 ``` 
+### python_zip
+```
+![image](https://github.com/stachulemko/doc/assets/88165736/21c1f55f-7136-4cdc-8c35-56f38f1b9086)
+```
 
 
