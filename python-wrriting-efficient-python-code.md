@@ -10,5 +10,8 @@ n-petle
 ```
 ![image](https://github.com/stachulemko/doc/assets/88165736/5dd0d250-5f27-4cd4-af36-0b79cc6baeeb)
 bardziej dokladniejsze wyswietla kazda linijskie i jej zlozoniosc czasowa przyczym nie trzeba przy kazdej linijce pisac tak jak przypadku time 
+#czytanie tablicy lprun
+![image](https://github.com/stachulemko/doc/assets/88165736/ed3748d3-b883-44f2-9c72-7b47be1bce10)
+
 ```
 
