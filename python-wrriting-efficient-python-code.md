@@ -14,4 +14,10 @@ bardziej dokladniejsze wyswietla kazda linijskie i jej zlozoniosc czasowa przycz
 ![image](https://github.com/stachulemko/doc/assets/88165736/ed3748d3-b883-44f2-9c72-7b47be1bce10)
 
 ```
+### memory_profiler
+```
+![image](https://github.com/stachulemko/doc/assets/88165736/c345bb59-bfac-4bd6-9de7-c755ea48a087)
+używamy go od sprawdzania zużycia pamięci naszego kodu
+``` 
+
 
