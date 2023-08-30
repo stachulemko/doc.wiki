@@ -106,5 +106,9 @@ print(names_uppercase)
 ![image](https://github.com/stachulemko/doc/assets/88165736/21c1f55f-7136-4cdc-8c35-56f38f1b9086)
 ---jak uzywac zipa !!!
 ```
+### collection_counter
+```
+![image](https://github.com/stachulemko/doc/assets/88165736/99e84ebc-351a-4c3b-a578-fa36c7e79a0e)
+```
 
 
