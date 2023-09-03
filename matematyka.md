@@ -1,0 +1,1 @@
+[rozwiazywanie-rownan-kwadratowych](https://szaloneliczby.pl/rozwiazywanie-rownan-kwadratowych/)
