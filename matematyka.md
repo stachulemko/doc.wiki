@@ -1,1 +1,2 @@
-[rozwiazywanie-rownan-kwadratowych](https://szaloneliczby.pl/rozwiazywanie-rownan-kwadratowych/)
+* [rozwiazywanie-rownan-kwadratowych](https://szaloneliczby.pl/rozwiazywanie-rownan-kwadratowych/)
+* [postac-ogolna-iloczynowa-i-kanoniczna-funkcji-kwadratowej](https://szaloneliczby.pl/postac-ogolna-iloczynowa-i-kanoniczna-funkcji-kwadratowej/)
