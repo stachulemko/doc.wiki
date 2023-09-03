@@ -2,3 +2,5 @@
 * [postac-ogolna-iloczynowa-i-kanoniczna-funkcji-kwadratowej](https://szaloneliczby.pl/postac-ogolna-iloczynowa-i-kanoniczna-funkcji-kwadratowej/)
 * [przeksztalcenia-wykresow-funkcji](https://szaloneliczby.pl/przeksztalcenia-wykresow-funkcji/)
 * [zadania-optymalizacyjne](https://szkolamaturzystow.pl/baza-wiedzy/1609252019-zadania-optymalizacyjne)
+* [wierzcholek funkcji kwadratowej](https://www.matmana6.pl/parabola)
+* [zadania-optymalizacyjne-funkcja-kwadratowa](https://www.matmana6.pl/zadania-optymalizacyjne-funkcja-kwadratowa)
