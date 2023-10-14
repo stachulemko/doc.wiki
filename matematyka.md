@@ -4,3 +4,4 @@
 * [zadania-optymalizacyjne](https://szkolamaturzystow.pl/baza-wiedzy/1609252019-zadania-optymalizacyjne)
 * [wierzcholek funkcji kwadratowej](https://www.matmana6.pl/parabola)
 * [zadania-optymalizacyjne-funkcja-kwadratowa](https://www.matmana6.pl/zadania-optymalizacyjne-funkcja-kwadratowa)
+* [rozwiazywanie-rownan](https://opracowania.pl/opracowania/matematyka/rozwiazywanie-rownan,oid,1816)
