@@ -1,5 +1,5 @@
 ###how to refresh (code)
-'''
+```
 from telnetlib import STATUS
 from selenium import webdriver
 from selenium.webdriver.common.by import By
@@ -104,4 +104,4 @@ def register_and_check_email_availability(emails):
 
 email_to_check = ["anna", "kowal", "dadasdfgfasfafda", "akepka"]
 register_and_check_email_availability(email_to_check)
-'''
+```
