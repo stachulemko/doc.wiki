@@ -27,3 +27,5 @@ In addition to these security features, the Pixel 8 Pro also offers encrypted st
 ### very_important_security_artical
 
 https://www.efani.com/blog/google-pixel-8-security-review
+
+### https://store.google.com/us/product/pixel_8_pro_specs?hl=en-US
