@@ -23,3 +23,7 @@ Furthermore, the Pixel 8 Pro incorporates Google Play Protect, a security featur
 Google’s commitment to user privacy is also evident in the Pixel 8 Pro’s security features. The device includes a privacy dashboard that gives you a comprehensive overview of the permissions granted to each app. This allows you to easily manage and control what data and information each app has access to, putting you in full control of your privacy.
 
 In addition to these security features, the Pixel 8 Pro also offers encrypted storage, protecting your sensitive data from unauthorized access. With these advanced security measures in place, you can have peace of mind knowing that your personal information and data are secure on the Google Pixel 8 Pro.
+
+### very_important_security_artical
+
+https://www.efani.com/blog/google-pixel-8-security-review
