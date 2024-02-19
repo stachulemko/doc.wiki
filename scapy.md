@@ -46,3 +46,14 @@ srp() - The function srp() does the same for layer 2 packets (Ethernet, 802.3, e
 dport=23 - A TCP packet needs a destination, so you can use dport to specify one and I've chosen
 port 23 (Telnet) as my example.
 ```
+### wysyłanie pakietu
+```
+import socket
+from scapy.all import StreamSocket, Raw
+
+s = socket.socket()
+s.connect(("192.168.1.46", 6379))
+
+ss = StreamSocket(s, Raw)
+ss.sr1(Raw("Hello World"))
+```
