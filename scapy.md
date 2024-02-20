@@ -57,3 +57,7 @@ s.connect(("192.168.1.46", 6379))
 ss = StreamSocket(s, Raw)
 ss.sr1(Raw("Hello World"))
 ```
+### wysyłanie pakietu z wiadomoscia 
+```
+p=sr1(IP(src="192.168.1.48",dst="192.168.1.46")/TCP()/"Hello World")
+```
