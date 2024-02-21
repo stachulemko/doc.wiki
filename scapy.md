@@ -60,4 +60,11 @@ ss.sr1(Raw("Hello World"))
 ### wysyłanie pakietu z wiadomoscia 
 ```
 p=sr1(IP(src="192.168.1.48",dst="192.168.1.46")/TCP()/"Hello World")
+
+```
+### extract tcp flags value 
+```
+p=sr1(IP(src="192.168.1.48",dst="192.168.1.46")/TCP()/"Hello World")
+str(p[TCP].flags)
+
 ```
