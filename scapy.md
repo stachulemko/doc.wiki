@@ -72,3 +72,7 @@ str(p[TCP].flags)
 ```
 <IP  version=4 ihl=5 tos=0x0 len=44 id=0 flags=DF frag=0 ttl=64 proto=tcp chksum=0xb71d src=192.168.1.46 dst=192.168.1.48 |<TCP  sport=ssh dport=666 seq=2929346681 ack=1 dataofs=6 reserved=0 flags=SA window=64240 chksum=0x1fb2 urgptr=0 options=[('MSS', 1460)] |<Padding  load='\x00\x00' |>>> 
 ```
+### sniffing packet with soursce and destination 
+```
+sniff(filter="dst 192.168.1.52 and src 192.168.1.46", prn=lambda x: x.summary())
+```
