@@ -1,4 +1,4 @@
-### uzywanie cat
+# uzywanie cat
 ## gdy nazwa pliku nie jest odpowiednia nie poprawna(oznacza cos innego)
 ```
 1. Użycie ścieżki względnej lub bezwzględnej (poprzez wskazanie ścieżki pliku)
