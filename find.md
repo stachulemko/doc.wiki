@@ -19,4 +19,7 @@ Polecenie find umożliwia filtrowanie wyników według różnych typów plików 
 -type s – gniazda (sockets).
 
 Przykładowo, jeśli chcesz znaleźć wszystkie katalogi w bieżącym katalogu (wraz z podkatalogami), użyj:
+
+find . -type d
+
 ```
