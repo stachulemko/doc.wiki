@@ -20,6 +20,9 @@ Polecenie find umożliwia filtrowanie wyników według różnych typów plików 
 
 Przykładowo, jeśli chcesz znaleźć wszystkie katalogi w bieżącym katalogu (wraz z podkatalogami), użyj:
 
-find . -type d
+1 -- find . -type d
+2 -- find . -type f -user bandit7 -group bandit6 -size 33c
+
+
 
 ```
