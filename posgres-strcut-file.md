@@ -1,3 +1,4 @@
+```
 Struktura fizycznego pliku PostgreSQL
 1. Poszczególne strony (pages)
 
@@ -45,3 +46,4 @@ realny ciąg znaków,
 Jak to wygląda w jednym rekordzie?
 
 Wyobraź sobie stronę z jednym rekordem:
+```
