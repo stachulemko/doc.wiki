@@ -1,5 +1,5 @@
 ## Lost Update 
-```
+
 The lost update anomaly occurs when two transactions read the same table row, then one
 of the transactions updates this row, and finally the other transaction updates the same
 row without taking into account any changes made by the first transaction.
@@ -9,4 +9,3 @@ reads the same value. The first transaction increases the balance (making it $ï¿
 writes the new value into the database. The second transaction does the same: it gets
 $ï¿½,ï¿½ï¿½ï¿½ after increasing the balance and writes this value. As a result, the customer loses
 $ï¿½ï¿½ï¿½.
-```
