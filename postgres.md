@@ -20,3 +20,17 @@ not committed) and allows the customer to withdraw the money—even though the f
 transaction gets interrupted and its changes are rolled back, so the account is empty.
 The standard allows dirty reads at the Read Uncommitted level.
 
+
+## Non-Repeatable Reads and Read Committed
+The non-repeatable read anomaly occurs when a transaction reads the same row twice,
+whereas another transaction updates (or deletes) this row between these reads and commits the change. Consequently, the first transaction gets different results.
+For example, suppose there is a consistency rule that forbids having a negative balance in
+bank accounts. The first transaction is going to reduce the account balance by $���. It
+checks the current value, gets $�,���, and decides that this operation is possible. At the
+same time, another transaction withdraws all the money from this account and commits
+the changes. If the first transaction checked the balance again at this point, it would get
+$� (but the decision to withdraw the money is already taken, and this operation causes an
+overdraft).
+The standard allows non-repeatable reads at the Read Uncommitted and Read Committed
+levels.
+
