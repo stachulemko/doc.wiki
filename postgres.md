@@ -1,4 +1,4 @@
-# Lost Update
+## Lost Update 
 ```
 The lost update anomaly occurs when two transactions read the same table row, then one
 of the transactions updates this row, and finally the other transaction updates the same
