@@ -1,4 +1,4 @@
-Cache (buforowanie) to mechanizm, dzięki któremu Linux przyspiesza dostęp do danych
+## Cache (buforowanie) to mechanizm, dzięki któremu Linux przyspiesza dostęp do danych
 
 Rodzaje cache w Linuxie
 Page Cache
