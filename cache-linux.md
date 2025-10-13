@@ -1,5 +1,5 @@
 ## Cache (buforowanie) to mechanizm, dzięki któremu Linux przyspiesza dostęp do danych
-
+```
 Rodzaje cache w Linuxie
 Page Cache
 
@@ -20,3 +20,4 @@ Buffer Cache
 Buforuje bloki danych na poziomie urządzenia (np. dysku).
 
 Używane przy niskopoziomowych operacjach I/O.
+```
