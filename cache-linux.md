@@ -21,3 +21,5 @@ Buforuje bloki danych na poziomie urządzenia (np. dysku).
 
 Używane przy niskopoziomowych operacjach I/O.
 ```
+
+<img width="1378" height="254" alt="image" src="https://github.com/user-attachments/assets/987f6185-52bf-4c85-ade6-fb27f19a8287" />
