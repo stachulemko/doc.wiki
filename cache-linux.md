@@ -23,3 +23,8 @@ Używane przy niskopoziomowych operacjach I/O.
 ```
 
 <img width="1378" height="254" alt="image" src="https://github.com/user-attachments/assets/987f6185-52bf-4c85-ade6-fb27f19a8287" />
+
+
+
+<img width="1459" height="603" alt="image" src="https://github.com/user-attachments/assets/0f4271c6-f6fb-4a1c-9266-884b43b8f499" />
+
