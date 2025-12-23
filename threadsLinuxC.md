@@ -1,4 +1,4 @@
-
+```
 uper pytanie 👍
 To jest dokładnie serce wątków w Linuksie.
 Wyjaśnię każde pole bardzo prosto, po kolei.
@@ -115,3 +115,4 @@ Linux robi logicznie:
 
 // w nowym wątku:
 worker(&d);
+```
