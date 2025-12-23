@@ -444,3 +444,158 @@ Jeśli chcesz, następnym krokiem możemy:
 * porównać **pthread vs C++ std::thread**
 
 Powiedz 👍
+-----------------------------------------------
+
+
+<html><head></head><body><p>Jasne 👍<br>Zrobimy <strong>kilka bardzo prostych, „życiowych” przykładów użycia danych w wątkach pthread</strong>, tak żebyś <strong>zobaczył różne wzorce</strong>, a nie tylko jeden.</p><p>Każdy przykład = <strong>konkretny cel + minimalny kod + co z tego wynika</strong>.</p><hr><h1>🧵 PRZYKŁADY UŻYCIA DANYCH W WĄTKACH (pthread)</h1><hr><h2>🟢 1️⃣ Każdy wątek dostaje WŁASNE dane (bez mutexa)</h2><h3>Cel</h3><p>Każdy wątek liczy coś <strong>niezależnie</strong>.</p><pre><code class="language-cpp">#include &lt;pthread.h&gt;
+#include &lt;iostream&gt;
+
+struct Args {
+    int id;
+};
+
+void* worker(void* arg) {
+    Args* a = (Args*)arg;
+    std::cout &lt;&lt; "Wątek " &lt;&lt; a-&gt;id &lt;&lt; "\n";
+    return nullptr;
+}
+
+int main() {
+    pthread_t t[3];
+    Args args[3];
+
+    for (int i = 0; i &lt; 3; i++) {
+        args[i].id = i;
+        pthread_create(&amp;t[i], nullptr, worker, &amp;args[i]);
+    }
+
+    for (int i = 0; i &lt; 3; i++)
+        pthread_join(t[i], nullptr);
+}
+</code></pre><h3>Co tu widzisz?</h3><p>✔ dane są na stacku <code>main</code><br>✔ każdy wątek ma własne <code>Args</code><br>✔ brak współdzielenia → brak mutexa</p><hr><h2>🟢 2️⃣ Wspólne dane + mutex (klasyka)</h2><h3>Cel</h3><p>Kilka wątków modyfikuje <strong>jedną wspólną zmienną</strong>.</p><pre><code class="language-cpp">#include &lt;pthread.h&gt;
+#include &lt;iostream&gt;
+
+pthread_mutex_t m = PTHREAD_MUTEX_INITIALIZER;
+
+struct Shared {
+    int counter;
+};
+
+void* worker(void* arg) {
+    Shared* s = (Shared*)arg;
+
+    pthread_mutex_lock(&amp;m);
+    s-&gt;counter++;
+    pthread_mutex_unlock(&amp;m);
+
+    return nullptr;
+}
+
+int main() {
+    Shared s{0};
+    pthread_t t[5];
+
+    for (int i = 0; i &lt; 5; i++)
+        pthread_create(&amp;t[i], nullptr, worker, &amp;s);
+
+    for (int i = 0; i &lt; 5; i++)
+        pthread_join(t[i], nullptr);
+
+    std::cout &lt;&lt; "counter = " &lt;&lt; s.counter &lt;&lt; "\n";
+}
+</code></pre><h3>Wniosek</h3><p>❌ bez mutexa → zły wynik<br>✔ mutex chroni wspólne dane</p><hr><h2>🟢 3️⃣ Dane na HEAPIE, używane przez wątki</h2><h3>Cel</h3><p>Wspólna struktura na heapie (typowe w systemach).</p><pre><code class="language-cpp">#include &lt;pthread.h&gt;
+#include &lt;iostream&gt;
+
+pthread_mutex_t m = PTHREAD_MUTEX_INITIALIZER;
+
+struct Shared {
+    int value;
+};
+
+void* worker(void* arg) {
+    Shared* s = (Shared*)arg;
+
+    pthread_mutex_lock(&amp;m);
+    s-&gt;value += 10;
+    pthread_mutex_unlock(&amp;m);
+
+    return nullptr;
+}
+
+int main() {
+    Shared* s = new Shared{0};
+    pthread_t t1, t2;
+
+    pthread_create(&amp;t1, nullptr, worker, s);
+    pthread_create(&amp;t2, nullptr, worker, s);
+
+    pthread_join(t1, nullptr);
+    pthread_join(t2, nullptr);
+
+    std::cout &lt;&lt; s-&gt;value &lt;&lt; "\n";
+    delete s;
+}
+</code></pre><hr><h2>🟢 4️⃣ Producer → Consumer (cond var, minimum)</h2><h3>Cel</h3><p>Jeden wątek produkuje dane, drugi je odbiera.</p><pre><code class="language-cpp">#include &lt;pthread.h&gt;
+#include &lt;iostream&gt;
+
+pthread_mutex_t m = PTHREAD_MUTEX_INITIALIZER;
+pthread_cond_t cv = PTHREAD_COND_INITIALIZER;
+int data = 0;
+bool ready = false;
+
+void* producer(void*) {
+    pthread_mutex_lock(&amp;m);
+    data = 42;
+    ready = true;
+    pthread_cond_signal(&amp;cv);
+    pthread_mutex_unlock(&amp;m);
+    return nullptr;
+}
+
+void* consumer(void*) {
+    pthread_mutex_lock(&amp;m);
+    while (!ready)
+        pthread_cond_wait(&amp;cv, &amp;m);
+
+    std::cout &lt;&lt; "Odebrane: " &lt;&lt; data &lt;&lt; "\n";
+    pthread_mutex_unlock(&amp;m);
+    return nullptr;
+}
+
+int main() {
+    pthread_t p, c;
+    pthread_create(&amp;c, nullptr, consumer, nullptr);
+    pthread_create(&amp;p, nullptr, producer, nullptr);
+
+    pthread_join(p, nullptr);
+    pthread_join(c, nullptr);
+}
+</code></pre><hr><h2>🟢 5️⃣ Przekazywanie wyniku z wątku (<code>pthread_join</code>)</h2><h3>Cel</h3><p>Wątek liczy wynik i oddaje go.</p><pre><code class="language-cpp">#include &lt;pthread.h&gt;
+#include &lt;iostream&gt;
+
+void* worker(void*) {
+    int* result = new int(123);
+    return result;
+}
+
+int main() {
+    pthread_t t;
+    void* ret;
+
+    pthread_create(&amp;t, nullptr, worker, nullptr);
+    pthread_join(t, &amp;ret);
+
+    int* value = (int*)ret;
+    std::cout &lt;&lt; *value &lt;&lt; "\n";
+    delete value;
+}
+</code></pre><p>⚠️ heap → main sprząta</p><hr><h2>🧠 JAK WYBRAĆ WZORZEC?</h2>
+Sytuacja | Wzorzec
+-- | --
+Brak współdzielenia | osobne dane
+Wspólna zmienna | mutex
+Wiele zadań | thread pool
+Kolejka | cond var
+Wynik z wątku | join + return
+
+<hr><h2>TL;DR</h2><ul><li><p>✔ wątki mogą używać danych na stacku <code>main</code></p></li><li><p>✔ heap jest wspólny</p></li><li><p>✔ mutex chroni dane</p></li><li><p>❌ brak synchronizacji = UB</p></li><li><p>❌ <code>delete</code> w wątku bez umowy = crash</p></li></ul><hr><p>Jeśli chcesz, następne dobre kroki:</p><ul><li><p><strong>pełny producer–consumer (queue)</strong></p></li><li><p><strong>thread pool na pthread</strong></p></li><li><p><strong>typowe bugi (race, deadlock)</strong></p></li><li><p><strong>jak Linux planuje te wątki</strong></p></li></ul><p>Napisz, co robimy dalej 👌</p></body></html>
