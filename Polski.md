@@ -30,4 +30,13 @@ literatura ktora miała przedstawiać wzroce osobowe
 ```
 Powstała najprawdopodobnije około 13 wieku . Ludzie w tym utworze zwracaja sie do matki boskiej i Jana Chrzciciela z prośbą o wstawiennctwo do boga 
 <img width="426" height="480" alt="obraz" src="https://github.com/user-attachments/assets/be879eae-6fbd-418a-8b82-a27caa0b6e07" />
+
+Ludzie proszą boga o szczęsliwe życie na ziemi oraz o możliwość dostania sie do nieba .Bogu rodzica była traktowana jako pierwszy hymn polski ktory był grany podczas bitew naprzyklad pod grumwaldem albo pod warną dodatkowo był on rowniez odgrywany podczas koronacji władców naprzyklad z dynastji jagielonów . Pieśn ta nazywana jest karmen patrium czyli jezeli ojczyzniania .Pieśn ta wplynela na to ze matka boska stala sie patronka polski. W tekscie wystepuja liczne archaizmy ktore pozwalaja okreslic z jakiej wieku jest tekst . 
 ```
+# Lament swietokrzyski
+
+``` 
+Zale matki boskiej pod krzyżem . W lamencie jest przedstawiony jest inny obraz matki boskiej .Jest ona cierpiąca poniewaz jej syn odznaje bólu i umiera na krzyżu .Matka boska przedstawiona jest kontrastowo w lamencie jest slaba i ludzka w bogu rodzicy jest bosa przekracza , silna . W "Lamencie świętokrzyskim" występuje motyw stabat mater dolorosa - stała matka boleściwa . A w lamencie matka zwrca sie do ludzi a w bogurodzicy ludzie zwracaja sie do matki boskiej .Matka boska zwraca sie do różnych grup ludzi .Potem zwraca sie do samego jezusa synku kochany ordziel z matka swoje rany i chce wspomoc jezusa w cierpieniu w celu podkreslenia miłości do jezusa matka boska uzywa zdrobnien synku , główka . Zwraca się do matke nie zyczy zadnej matce takiego cierpienia jakie ona przezyła .
+```
+``` 
+
