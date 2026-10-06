@@ -1,2 +1,4 @@
-### abhorrent - odrażający
-### to colide with somone - zderzyc sie
+```
+abhorrent - odrażający
+to colide with somone - zderzyc sie
+```
