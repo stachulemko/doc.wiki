@@ -9,7 +9,7 @@ stdio (fread/fwrite) | Standard C (libc) | W pamięci procesu (FILE*) + Page Cac
 
 
 
-iouring vs traditional read/write on files
+# iouring vs traditional read/write on files
 By[Min Wang](https://blog.comrite.com/author/mingewang/)
 Jul 16, 2024
 [william_free skylarmaexo nude william_free](https://lajugadafinanciera.com/)
