@@ -1,1 +1,2 @@
-s
+https://pl.aliexpress.com/item/1005013015345171.html?spm=a2g0o.productlist.main.2.1c8c4a54X4CMyQ&algo_pvid=da935f66-03f2-4053-b0cc-b885e4ee1569&algo_exp_id=da935f66-03f2-4053-b0cc-b885e4ee1569-1&pdp_ext_f=%7B%22order%22%3A%22-1%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21PLN%21323.60%21232.99%21%21%21539.15%21388.18%21%400b5e1a3817929663165882522e0d44%2112000060076796343%21sea%21PL%210%21ABX%211%210%21n_tag%3A-29910%3Bd%3Af7693586%3Bm03_new_user%3A-29895&curPageLogUid=no4MRQV4Zd1u&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013015345171%7C_p_origin_prod%3A
+- czujnik z sruba romiary podane w opsie ! 
