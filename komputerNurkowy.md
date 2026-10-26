@@ -12,3 +12,5 @@ https://kamami.pl/moduly-bluetooth/574416-mdbt42q-512kv2-modul-bluetooth-low-ene
 
 https://www.digikey.pl/pl/products/detail/u-blox/MAX-M10S-00B/15712906?srsltid=AYCX9vJEiHqY8gFmvzRRWh4zQFwqCiFvsNOt_cuh8xcgIw-KsjtPq_EI 
 - gps ! 
+https://pl.aliexpress.com/item/1005012627640739.html?spm=a2g0o.productlist.main.6.268e2bbaseChTO&algo_pvid=b16d0855-2c4b-4f7e-b896-9c96c980ec4f&algo_exp_id=b16d0855-2c4b-4f7e-b896-9c96c980ec4f-5&pdp_ext_f=%7B%22order%22%3A%221%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21PLN%2132.79%2124.59%21%21%218.15%216.11%21%400b15841617930317967565510e0ea0%2112000058862553150%21sea%21PL%210%21ABX%211%210%21n_tag%3A-29910%3Bd%3Af7693586%3Bm03_new_user%3A-29895&curPageLogUid=qqv3dwXcDDdG&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005012627640739%7C_p_origin_prod%3A
+-ekran
