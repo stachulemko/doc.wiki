@@ -17,4 +17,8 @@ https://pl.aliexpress.com/item/1005012627640739.html?spm=a2g0o.productlist.main.
 
 
 https://www.infineon.com/part/TLV4964-5TB
- na przyciski magnetyczne ! 
+ na przyciski magnetyczne 3 sztuki
+
+
+https://pl.aliexpress.com/item/1005013237105963.html?pdp_npi=6%40dis%21PLN%214.23%214.23%21%21%217.04%217.04%21%402102f1cd17928224276212668e0e0e%2112000060661028391%21affd%21%21%21%211%210%21&dp=CjwKCAjw9PvWBhAxEiwAddzYyfOyOC3wyFPledL7GX1p9DBuBsTDZHCBJR5JD0dDj8vJ13IWgKWJMxoCG4sQAvD_BwE%400AAAAACWZmZmqwge_-F1sTs919M1zLZxwm%40Cj4KCAjw0fbWBhBHEi4AYxRx4MBRPY_DTtzklO4-6kSi-qa_3KexCO2smxZLm3BB9hFiga_rH-LDkcE5GgKGRQ&tracking_id=NTMwMi1nLTI%3D&gad_source=1&gad_campaignid=24310008922&gclid=CjwKCAjw9PvWBhAxEiwAddzYyfOyOC3wyFPledL7GX1p9DBuBsTDZHCBJR5JD0dDj8vJ13IWgKWJMxoCG4sQAvD_BwE&aff_fcid=1ae672359c5d4305aa7f3713f19d4d31-1793032546008-02847&aff_fsk=&aff_platform=api-new-product-query&sk=&aff_trace_key=1ae672359c5d4305aa7f3713f19d4d31-1793032546008-02847&terminal_id=55f36369382d42f4a7a7b235452b73b5&afSmartRedirect=y
+dodatkowa pamiec flash na logi nurkowe ! 
