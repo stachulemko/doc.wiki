@@ -7,3 +7,5 @@ https://pl.aliexpress.com/item/1005012691523025.html?spm=a2g0o.productlist.main.
 
 https://kamami.pl/moduly-bluetooth/574416-mdbt42q-512kv2-modul-bluetooth-low-energy-nrf52832-5906623429882.html
 - bluetooth ! 
+
+https://www.digikey.pl/pl/products/detail/u-blox/MAX-M10S-00B/15712906?srsltid=AYCX9vJEiHqY8gFmvzRRWh4zQFwqCiFvsNOt_cuh8xcgIw-KsjtPq_EI - gps ! 
