@@ -40,3 +40,9 @@ Zale matki boskiej pod krzyżem . W lamencie jest przedstawiony jest inny obraz 
 ```
 ``` 
 
+```
+Prometezim - poswięcenie jednostki za ogół gdy kondrad mowi że "jestem milion bo za miliony cieprie katusze"
+Mesjanizm - widzenie ksiedza Piotra i polska przedstawiona jako chrystus jako mesjarz ktory wyzwoli polakow 
+psychomachia - wlaka i dorbych duchow 
+```
+
