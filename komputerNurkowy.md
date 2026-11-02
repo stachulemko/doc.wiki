@@ -15,7 +15,7 @@
 | **Ładowarka** | MCP73831T-2ACI/OT (Microchip) | SOT-23-5 | Ładowanie Li-Po 4,2 V, do 500 mA |
 | **Pomiar baterii** | MAX17048G+T10 (Analog Devices) | TDFN-8 | Procent naładowania przez I2C |
 | **Podświetlenie** | TPS61169DCKR (TI) | SC70-5 | Sterowanie LED ekranu z PWM, jeśli pasuje do danych ekranu |
-| **Alarm wibracyjny** | Precision Microdrives 310-101 | Silnik 10 × 3,4 mm | Wyczuwalne ostrzeżenia podczas nurkowania |
+| **Alarm wibracyjny** | ABS07-32.768KHZ-7-T | Silnik 10 × 3,4 mm | Wyczuwalne ostrzeżenia podczas nurkowania |
 | **Sterowanie alarmem** | AO3400A + dioda 1N4148W | SOT-23 + SOD-123 | Włączanie silnika z pinu GPIO |
 | **Zegar RTC** | Abracon ABS07-32.768KHZ-7-T | SMD 3,2 × 1,5 mm | Kwarc dla RTC w STM32, 7 pF, ±20 ppm |
 | **Złącze ekranu** | Hirose FH12-18S-0.5SH(55) | FPC 18-pin, raster 0,5 mm | Podłączenie wyświetlacza |
