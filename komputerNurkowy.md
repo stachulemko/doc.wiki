@@ -11,7 +11,13 @@
 | **Bluetooth (BLE)** | Raytac MDBT42Q-AT, (nRF52832) | Moduł SMD | UART | 3.3V | Zrzut logów do telefonu, aktualizacja firmware | [Kamami](https://kamami.pl/moduly-bluetooth/574416-mdbt42q-512kv2-modul-bluetooth-low-energy-nrf52832-5906623429882.html) |
 | **Przyciski (x3)** | DRV5032FADBZR | SOT-23 | GPIO (EXTI) | 3.3V | Magnetyczne przyciski hermetyczne przez obudowę | [Infineon](https://www.infineon.com/part/TLV4964-5TB) |
 | **Zasilanie** | Li-Po 3.7V (~1000–1400 mAh) | Płaskie ogniwo | Power Rail | 3.0V – 4.2V | Płaskie ogniwo z 
-Regulator 3,3 V	TPS63802DLAR (TI)	VSON-10	Stabilne 3,3 V przy napięciu baterii 3,0–4,2 V, do 2 A
-Ładowarka	MCP73831T-2ACI/OT (Microchip)	SOT-23-5	Ładowanie Li-Po 4,2 V, do 500 mA
-Pomiar baterii	MAX17048G+T10 (Analog Devices)	TDFN-8	Procent naładowania przez I2C
-Podświetlenie	TPS61169DCKR (TI)	SC70-5	Sterowanie LED ekranu z PWM, jeśli pasuje do danych ekranu
+| **Regulator 3,3 V** | TPS63802DLAR (TI) | VSON-10 | Stabilne 3,3 V z baterii 3,0–4,2 V, do 2 A |
+| **Ładowarka** | MCP73831T-2ACI/OT (Microchip) | SOT-23-5 | Ładowanie Li-Po 4,2 V, do 500 mA |
+| **Pomiar baterii** | MAX17048G+T10 (Analog Devices) | TDFN-8 | Procent naładowania przez I2C |
+| **Podświetlenie** | TPS61169DCKR (TI) | SC70-5 | Sterowanie LED ekranu z PWM, jeśli pasuje do danych ekranu |
+| **Alarm wibracyjny** | Precision Microdrives 310-101 | Silnik 10 × 3,4 mm | Wyczuwalne ostrzeżenia podczas nurkowania |
+| **Sterowanie alarmem** | AO3400A + dioda 1N4148W | SOT-23 + SOD-123 | Włączanie silnika z pinu GPIO |
+| **Zegar RTC** | Abracon ABS07-32.768KHZ-7-T | SMD 3,2 × 1,5 mm | Kwarc dla RTC w STM32, 7 pF, ±20 ppm |
+| **Złącze ekranu** | Hirose FH12-18S-0.5SH(55) | FPC 18-pin, raster 0,5 mm | Podłączenie wyświetlacza |
+| **Programowanie** | Tag-Connect TC2030-NL + kabel TC2030-CTX-NL | Pola na PCB | SWD bez dużego złącza na płytce |
+| **Ochrona ESD** | TPD1E10B06DPYR (TI) | 0402 | Ochrona linii ładowania i SWD, po jednej diodzie na linię |
