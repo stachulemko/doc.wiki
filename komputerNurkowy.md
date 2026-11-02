@@ -11,3 +11,7 @@
 | **Bluetooth (BLE)** | Raytac MDBT42Q-AT, (nRF52832) | Moduł SMD | UART | 3.3V | Zrzut logów do telefonu, aktualizacja firmware | [Kamami](https://kamami.pl/moduly-bluetooth/574416-mdbt42q-512kv2-modul-bluetooth-low-energy-nrf52832-5906623429882.html) |
 | **Przyciski (x3)** | DRV5032FADBZR | SOT-23 | GPIO (EXTI) | 3.3V | Magnetyczne przyciski hermetyczne przez obudowę | [Infineon](https://www.infineon.com/part/TLV4964-5TB) |
 | **Zasilanie** | Li-Po 3.7V (~1000–1400 mAh) | Płaskie ogniwo | Power Rail | 3.0V – 4.2V | Płaskie ogniwo z 
+Regulator 3,3 V	TPS63802DLAR (TI)	VSON-10	Stabilne 3,3 V przy napięciu baterii 3,0–4,2 V, do 2 A
+Ładowarka	MCP73831T-2ACI/OT (Microchip)	SOT-23-5	Ładowanie Li-Po 4,2 V, do 500 mA
+Pomiar baterii	MAX17048G+T10 (Analog Devices)	TDFN-8	Procent naładowania przez I2C
+Podświetlenie	TPS61169DCKR (TI)	SC70-5	Sterowanie LED ekranu z PWM, jeśli pasuje do danych ekranu
