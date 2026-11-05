@@ -1,21 +1,23 @@
 ### 🤿 Hardware Architecture & BOM
 
 | Kategoria | Komponent / Model | Obudowa (Package) | Interfejs | Napięcie | Rola w projekcie | Link / Dokumentacja |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |(https://www.st.com/en/microcontrollers-microprocessors/stm32g474re.html) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| | | | | | | [Link](https://www.st.com/en/microcontrollers-microprocessors/stm32g474re.html) |
 | **Wyświetlacz** | 3.2" IPS TFT (ST7789V2) | 18-pin FPC | 4-wire SPI | 3.3V / 9–12V LED | Główny ekran komputera (240×320) | [AliExpress](https://pl.aliexpress.com/item/1005012627640739.html) |
 | **Sensor głębokości** | Keller / MS5837 | Śruba M10/M12 | I2C | 3.3V | Pomiar ciśnienia wody i temperatury | [AliExpress](https://pl.aliexpress.com/item/1005013015345171.html) |
 | **Transmiter butli** | AS3933 (ScioSense) | QFN16 / TSSOP16 | SPI | 3.3V | 3-kanałowy odbiornik niskiej częstotliwości (LF 15–150 kHz) | [ScioSense AS3933](https://www.sciosense.com/as3933-lf-receiver-ic-2/) |
 | **Kompas / IMU** | BNO085 (CEVA / Hillcrest) | LGA-28 (5.2×3.8×1.1 mm) | I2C / SPI | 2.4V – 3.6V | Goły scalak 9-DoF z wbudowanym SH-2 (hardware sensor fusion) | [CEVA BNO080/085 Datasheet](https://www.ceva-ip.com/product/bno080-085/) |
-(https://pl.aliexpress.com/item/1005013237105963.html) |(https://kamami.pl/moduly-bluetooth/574416-mdbt42q-512kv2-modul-bluetooth-low-energy-nrf52832-5906623429882.html) |
+| | | | | | | [AliExpress](https://pl.aliexpress.com/item/1005013237105963.html) |
+| | | | | | | [Kamami](https://kamami.pl/moduly-bluetooth/574416-mdbt42q-512kv2-modul-bluetooth-low-energy-nrf52832-5906623429882.html) |
 | **Przyciski (x3)** | DRV5032FADBZR | SOT-23 | GPIO (EXTI) | 3.3V | Magnetyczne przyciski hermetyczne przez obudowę | [Infineon](https://www.infineon.com/part/TLV4964-5TB) |
-| **Zasilanie** | Li-Po 3.7V (~1000–1400 mAh) | Płaskie ogniwo | Power Rail | 3.0V – 4.2V | Płaskie ogniwo z 
-| **Regulator 3,3 V** | TPS63802DLAR (TI) | VSON-10 | Stabilne 3,3 V z baterii 3,0–4,2 V, do 2 A |
-| **Ładowarka** | MCP73831T-2ACI/OT (Microchip) | SOT-23-5 | Ładowanie Li-Po 4,2 V, do 500 mA |
-| **Pomiar baterii** | MAX17048G+T10 (Analog Devices) | TDFN-8 | Procent naładowania przez I2C |
-| **Podświetlenie** | TPS61169DCKR (TI) | SC70-5 | Sterowanie LED ekranu z PWM, jeśli pasuje do danych ekranu |
-| **Alarm wibracyjny** | ABS07-32.768KHZ-7-T | Silnik 10 × 3,4 mm | Wyczuwalne ostrzeżenia podczas nurkowania |
-| **Sterowanie alarmem** | AO3400A + dioda 1N4148W | SOT-23 + SOD-123 | Włączanie silnika z pinu GPIO |
-| **Zegar RTC** | Abracon ABS07-32.768KHZ-7-T | SMD 3,2 × 1,5 mm | Kwarc dla RTC w STM32, 7 pF, ±20 ppm |
-| **Złącze ekranu** | Hirose FH12-18S-0.5SH(55) | FPC 18-pin, raster 0,5 mm | Podłączenie wyświetlacza |
-| **Programowanie** | Tag-Connect TC2030-NL + kabel TC2030-CTX-NL | Pola na PCB | SWD bez dużego złącza na płytce |
-| **Ochrona ESD** | TPD1E10B06DPYR (TI) | 0402 | Ochrona linii ładowania i SWD, po jednej diodzie na linię |
+| **Zasilanie** | Li-Po 3.7V (~1000–1400 mAh) | Płaskie ogniwo | Power Rail | 3.0V – 4.2V | Płaskie ogniwo z | |
+| **Regulator 3,3 V** | TPS63802DLAR (TI) | VSON-10 | | | Stabilne 3,3 V z baterii 3,0–4,2 V, do 2 A | |
+| **Ładowarka** | MCP73831T-2ACI/OT (Microchip) | SOT-23-5 | | | Ładowanie Li-Po 4,2 V, do 500 mA | |
+| **Pomiar baterii** | MAX17048G+T10 (Analog Devices) | TDFN-8 | | | Procent naładowania przez I2C | |
+| **Podświetlenie** | TPS61169DCKR (TI) | SC70-5 | | | Sterowanie LED ekranu z PWM, jeśli pasuje do danych ekranu | |
+| **Alarm wibracyjny** | ABS07-32.768KHZ-7-T | Silnik 10 × 3,4 mm | | | Wyczuwalne ostrzeżenia podczas nurkowania | |
+| **Sterowanie alarmem** | AO3400A + dioda 1N4148W | SOT-23 + SOD-123 | | | Włączanie silnika z pinu GPIO | |
+| **Zegar RTC** | Abracon ABS07-32.768KHZ-7-T | SMD 3,2 × 1,5 mm | | | Kwarc dla RTC w STM32, 7 pF, ±20 ppm | |
+| **Złącze ekranu** | Hirose FH12-18S-0.5SH(55) | FPC 18-pin, raster 0,5 mm | | | Podłączenie wyświetlacza | |
+| **Programowanie** | Tag-Connect TC2030-NL + kabel TC2030-CTX-NL | Pola na PCB | | | SWD bez dużego złącza na płytce | |
+| **Ochrona ESD** | TPD1E10B06DPYR (TI) | 0402 | | | Ochrona linii ładowania i SWD, po jednej diodzie na linię | |
