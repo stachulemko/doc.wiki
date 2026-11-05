@@ -18,5 +18,4 @@
 | **Sterowanie alarmem** | AO3400A + dioda 1N4148W | SOT-23 + SOD-123 | | | Włączanie silnika z pinu GPIO | |
 | **Zegar RTC** | Abracon ABS07-32.768KHZ-7-T | SMD 3,2 × 1,5 mm | | | Kwarc dla RTC w ESP32-S3, 7 pF, ±20 ppm | |
 | **Złącze ekranu** | Hirose FH12-18S-0.5SH(55) | FPC 18-pin, raster 0,5 mm | | | Podłączenie wyświetlacza | |
-| **Programowanie** | Tag-Connect TC2030-NL + kabel TC2030-CTX-NL | Pola na PCB | | | SWD bez dużego złącza na płytce | |
-| **Ochrona ESD** | TPD1E10B06DPYR (TI) | 0402 | | | Ochrona linii ładowania i SWD, po jednej diodzie na linię | |
+| **Ochrona ESD** | TPD1E10B06DPYR (TI) | 0402 | | | Ochrona linii ładowania i USB, po jednej diodzie na linię | |
