@@ -16,6 +16,6 @@
 | **Podświetlenie** | TPS61169DCKR (TI) | SC70-5 | | | Sterowanie LED ekranu z PWM, jeśli pasuje do danych ekranu | |
 | **Alarm wibracyjny** | Vybronics VC1034B400D | Silnik 10 × 3,4 mm | | 3V | Wyczuwalne ostrzeżenia podczas nurkowania | [Vybronics VC1034B400D](https://www.vybronics.com/coin-vibration-motors/with-brushes/v-c1034b400d) |
 | **Sterowanie alarmem** | AO3400A + dioda 1N4148W | SOT-23 + SOD-123 | | | Włączanie silnika z pinu GPIO | |
-| **Zegar RTC** | Abracon ABS07-32.768KHZ-7-T | SMD 3,2 × 1,5 mm | | | Kwarc dla RTC w ESP32-S3, 7 pF, ±20 ppm | |
+| **Zegar RTC** | Micro Crystal RV-8803-C7 | SON-8, 3,2 × 1,5 × 0,8 mm | I2C | 1.5V – 5.5V | Zegar z kompensacją temperatury, ±3 ppm, budzenie ESP32-S3 przez INT | [RV-8803-C7 Datasheet](https://static.chipdip.ru/lib/274/DOC029274577.pdf) |
 | **Złącze ekranu** | Hirose FH12-18S-0.5SH(55) | FPC 18-pin, raster 0,5 mm | | | Podłączenie wyświetlacza | |
 | **Ochrona ESD** | TPD1E10B06DPYR (TI) | 0402 | | | Ochrona linii ładowania i USB, po jednej diodzie na linię | |
