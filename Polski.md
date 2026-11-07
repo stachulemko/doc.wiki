@@ -50,4 +50,7 @@ psychomachia - wlaka i dorbych duchow
 ```
 ten mesjarz na numer 44 
 Apokryfy - teskty nei uznane przez kosciół 
+
+
+1. Jańczewski , Wasilewski - o nich opowiada sobolewski w scenie więziennej 
 ```
