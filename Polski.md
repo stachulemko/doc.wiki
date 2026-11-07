@@ -46,3 +46,6 @@ Mesjanizm - widzenie ksiedza Piotra i polska przedstawiona jako chrystus jako me
 psychomachia - wlaka i dorbych duchow 
 ```
 
+### dziady 
+ten mesjarz na numer 44 
+
