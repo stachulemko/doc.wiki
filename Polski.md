@@ -53,4 +53,19 @@ Apokryfy - teskty nei uznane przez kosciół
 
 
 1. Jańczewski , Wasilewski - o nich opowiada sobolewski w scenie więziennej 
+Cichowski opwiada o nim Adolf Januszkiewicz 
+Janczewski podniosł czapke i krzyknał jescze polsak nie zgineła 
+Wasilewski leżał i przypominał jezusana krzyzu 
+Wchdozi kobieta i prosi o wstawiła sie 
+Pelikan - profesor chirurgi i sprzyłaj nowosilocowowi 
+Doktor - ojczym słowackiego naywał sie august becu
+chca upozorowac smierc rolisona zeby matka nie przychdozila 
+Cichowki był aresztowany przez rosjan 
+Okazała ze korturowana , narkotyzowali , i karmili sledziami 
+Wyjechal do rosji ale tam imrpowizowla na solnach byl w rosji 
+sa 3 piesni 
+kondrad nie jest czlowiek tlyko jest upiorem 
+w dekoracja w weselu pojawia sie matka 
+BAJAK GORECKIEGO 
+bog daje ludziom zborza zeby nie glodowoali 
 ```
