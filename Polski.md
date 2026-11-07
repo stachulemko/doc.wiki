@@ -49,4 +49,5 @@ psychomachia - wlaka i dorbych duchow
 # dziady 
 ```
 ten mesjarz na numer 44 
+Apokryfy - teskty nei uznane przez kosciół 
 ```
