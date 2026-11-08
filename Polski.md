@@ -68,4 +68,16 @@ kondrad nie jest czlowiek tlyko jest upiorem
 w dekoracja w weselu pojawia sie matka 
 BAJAK GORECKIEGO 
 bog daje ludziom zborza zeby nie glodowoali 
+
+
+.Widzenie ewy - ewa kladzie sie do snu i doswiadcza widzenia widzi matke boska z jezusem na rękach tylko w tym przypadku jezus dzieckiem i rzuca w ewe kwaiaty  kwiaty ukladaja sie i tworza kola . Na koncu pojaiwa sie roza ktora mowi do ewy zeby wzial ja na serce i zeby modlila sie za ludzi ktorzy przebywaja na syberi i za polska mlodziez roza to symbol chrystusa i matki boskiej .
+
+Sen senatora jest podzielony na dwie czesci peirwsza czesc pozytywna a druga to koszmar . Najpierwd senator odstaje nagrody od cara jest bardzo dorbze postrzegany . W drugiej czesci car sie od niego odwrocil poweidznae ze senator wypadl z lask symbolicznie umiera . Sen charakteryzuje postac senatora a tak naprawde jest slabym .Wszyscy mu sie klaniaja a po wypadnieciu z lask beda sie z niego smiac .Kobiety smeijace z senatora sa porownane do grzechotnikow .Diably wachaja sie czy zeslac na niego sen poniewaz obawaja ze senator moze sie poprawic . za kare chca wziasc czesc duaszy sentaroa do pielak i meczyc w piekle i potem znowy wlozyc do ciala 
+
+Salon warszawski scena opisane sa 2 grupy towarzystwo stolikowe i towarzystwo przy dzwiach towarzysto stolikowe to sa arystokraci naleza damy general i literat .Arystokraci nie przejmuja sie sytuacja polski chca sie przypodobac nowosilcowowi mowia ze szkoda ze sentaro wyjechal z warszawy poniewaz organizowal duze wystawne bale niedbaja o dobro kraju patrioci sa wyminine z imineia i nazwiska i jest to naprzykald wysocki zenon niemojewkis .Adolf januszkiewicz opowida historie cichowskiego ktory byl polski meczennnikiem . Nie nalzey pisac utowrow o cichowksim poniewaz polacy wola temtyke lekka 
+
+
+w peirwszej czesci pojawai sie ksiadz piotr ktory dyskutuje i przpowida smierc doktorowi bajkowowoi i ksiadz zostal uderozny przez pelikana . 
+Doktor w utowrze ginie w nietypowy spsob gdy sie do szuflady po pieniadze uderza go piorun .Ksiadz piotr opowida przypowiesci . 1 przypowisc zbojca przy murze w tej przypoweisci chdozi o to ze ludzie spali przy murze i wsrod nich byl zbojca ktortego anil oszczedil i powedizla mu ze mu ze ten mur sie zawali i wszyscy zginal . Zbojca zamiast ostrzec innych uciekl pojawil sie znowu anil ze zginie marna smiercia 
+2 o pokananym i zwysickeim wladcy .Pokonany wladca zostal wrzucony do wiezienai i ciszy sie ze zyje .Przyszedl zolnierz przyszedl do przegrnaego wladcy i poweidzial wladcy niehc sie nie ciesz poniewaz ten jego wladca tlyko dlatego go trzyma zeby go wozic do okola miasta >peirwsyz dych rerezentuje bajkowa i ma spalone cialo drugi duch to jest bajkow ma rozczlokowane cialo i goni za dziewica ktora jest demonem za tych duchem biegna psy . Ostani kondrad gustaw ma rane na czole i na piersi  (na czole wlaka z bofime podaczas egzoryzmow) rana na sercu nie sczescliwa milsoc jak rowniez cierpienie z powodu narodowo wyzwolenczych .Za konczenie jest otwarte   
 ```
