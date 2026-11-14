@@ -82,4 +82,7 @@ w peirwszej czesci pojawai sie ksiadz piotr ktory dyskutuje i przpowida smierc d
 Doktor w utowrze ginie w nietypowy spsob gdy sie do szuflady po pieniadze uderza go piorun .Ksiadz piotr opowida przypowiesci . 1 przypowisc zbojca przy murze w tej przypoweisci chdozi o to ze ludzie spali przy murze i wsrod nich byl zbojca ktortego anil oszczedil i powedizla mu ze mu ze ten mur sie zawali i wszyscy zginal . Zbojca zamiast ostrzec innych uciekl pojawil sie znowu anil ze zginie marna smiercia 
 2 o pokananym i zwysickeim wladcy .Pokonany wladca zostal wrzucony do wiezienai i ciszy sie ze zyje .Przyszedl zolnierz przyszedl do przegrnaego wladcy i poweidzial wladcy niehc sie nie ciesz poniewaz ten jego wladca tlyko dlatego go trzyma zeby go wozic do okola miasta >peirwsyz dych rerezentuje bajkowa i ma spalone cialo drugi duch to jest bajkow ma rozczlokowane cialo i goni za dziewica ktora jest demonem za tych duchem biegna psy . Ostani kondrad gustaw ma rane na czole i na piersi  (na czole wlaka z bofime podaczas egzoryzmow) rana na sercu nie sczescliwa milsoc jak rowniez cierpienie z powodu narodowo wyzwolenczych .Za konczenie jest otwarte   
 Ustep to dalsza droga przez rosje motyw miasta 
+
+
+Towarzystwo - filomatyczne 
 ```
