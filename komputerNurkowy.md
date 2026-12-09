@@ -1,5 +1,3 @@
- 
- 
 _______________________________________________________________________________
 | Kategoria | Komponent / Model | Obudowa (Package) | Interfejs | Napięcie | Rola w projekcie | Link / Dokumentacja |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -11,7 +9,7 @@ _______________________________________________________________________________
 | **Sterowanie Frontlight LED** | **AO3400A** + rezystor **68 Ω (0603)** | SOT-23 | GPIO (LEDC PWM) | 3.3V / 5.0V | Płynna regulacja jasności przedniego podświetlenia ekranu w nocy / pod wodą (5–15 mA) | [AO3400A Datasheet](https://www.aosmd.com/res/data_sheets/AO3400A.pdf) |
 | **Sensor głębokości** | Keller / MS5837-30BA | Śruba M10/M12 | I2C | 3.3V | Pomiar ciśnienia wody i temperatury | [AliExpress](https://pl.aliexpress.com/item/1005013015345171.html) |
 | **Transmiter butli** | AS3933 (ScioSense) | QFN16 / TSSOP16 | SPI | 3.3V | 3-kanałowy odbiornik niskiej częstotliwości (LF 15–150 kHz) | [ScioSense AS3933](https://www.sciosense.com/as3933-lf-receiver-ic-2/) |
-| **Antena odbiornika butli** | **Premo 3DC15-0720J** (cewka 3D, 3 osie X/Y/Z) + **3× 220 pF C0G 1% (0603)** | SMD 17,5 × 15,5 × 3,8 mm | — (do LF1P/LF2P/LF3P i LFN AS3933) | — | Trzy obwody rezonansowe LC (7,2 mH ∥ 220 pF ≈ 125 kHz) – odbiór sygnału z transmitera niezależnie od ułożenia komputera. Strojenie musi odpowiadać częstotliwości nadajnika | [Premo 3DC15-0720J](https://www.grupopremo.com/en/3dc15-3dcoil-smd-175x16x4-mm-247mh-10mh/498-3dc15-0720j.html) |
+| **Antena odbiornika butli** | **Sumida CAS13D31-722** (antena LF 3D, osie X/Y/Z) + **3× 220 pF C0G 1% (0603)** | SMD 13,2 × 13,2 mm | — (X: piny 7–4, Y: 2–5, Z: 1–8 → LF1P/LF2P/LF3P i LFN AS3933; piny 3 i 6 NC) | — | Trzy obwody rezonansowe LC (7,2 mH ∥ 220 pF ≈ 125 kHz) – odbiór sygnału z transmitera niezależnie od ułożenia komputera. Kondensator osi Z dobrać wg indukcyjności Z z datasheetu. Strojenie musi odpowiadać częstotliwości nadajnika | [LCSC C312971](https://www.lcsc.com/product-detail/C312971.html) |
 | **Kompas / IMU** | BNO085 (CEVA / Hillcrest) | LGA-28 (5.2×3.8×1.1 mm) | I2C / SPI | 2.4V – 3.6V | Goły scalak 9-DoF z wbudowanym SH-2 (hardware sensor fusion) | [CEVA BNO080/085 Datasheet](https://www.ceva-ip.com/product/bno080-085/) |
 | **Przyciski (x3)** | DRV5032FADBZR | SOT-23 | GPIO (EXTI) | 3.3V | Magnetyczne przyciski hermetyczne przez obudowę | [TI DRV5032](https://www.ti.com/lit/ds/symlink/drv5032.pdf) |
 | **Zasilanie** | Li-Po 3.7V (~1000–1400 mAh) | Płaskie ogniwo | Power Rail | 3.0V – 4.2V | Płaskie ogniwo z zabezpieczeniem PCM | — |
@@ -21,7 +19,6 @@ _______________________________________________________________________________
 | **Pomiar baterii** | MAX17048G+T10 (Analog Devices) | TDFN-8 | I2C | 3.3V | Procent naładowania przez I2C | [MAX17048 Datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/MAX17048-MAX17049.pdf) |
 | **Alarm wibracyjny** | Vybronics VC1234B016F | Silnik ~12 × 3,4 mm | — | 3V (2,7–3,3V) | Wyczuwalne ostrzeżenia podczas nurkowania, 2,0 G | [Vybronics VC1234B016F](https://www.digikey.be/en/products/detail/vybronics-inc/VC1234B016F/9974297) |
 | **Sterowanie alarmem** | AO3400A + dioda 1N4148W | SOT-23 + SOD-123 | GPIO | 3.3V | Włączanie silnika z pinu GPIO + dioda gasząca przepięcia | — |
-| **Alarm dźwiękowy** | Murata 7BB-20-6L0 | Tarcza piezo Ø20 mm, 0,42 mm, przewody | GPIO (PWM) | Maks. 3V AC | Sygnał dźwiękowy przez ściankę obudowy, ok. 6,3 kHz | [Murata 7BB-20-6L0](https://uk.farnell.com/murata/7bb-20-6l0/sounder-6-3khz-ext-drive/dp/1192520) |
+| **Alarm dźwiękowy** | **Same Sky CEB-20D64** (dawniej CUI) | Tarcza piezo Ø20 mm, przewody | GPIO (PWM, 2 piny w przeciwfazie: IO47 / IO41 przez 100 Ω) | Maks. 30V p-p (sterowanie ok. 6,6V p-p) | Sygnał dźwiękowy przez ściankę obudowy, ok. 6,5 kHz (zastępuje wycofaną Muratę 7BB-20-6L0) | [Same Sky CEB-20D64](https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/CEB-20D64/412385) |
 | **Zegar RTC** | Micro Crystal RV-8803-C7 | SON-8, 3,2 × 1,5 × 0,8 mm | I2C | 1.5V – 5.5V | Zegar z kompensacją temperatury, ±3 ppm, budzenie ESP32-S3 przez INT | [RV-8803-C7 Datasheet](https://static.chipdip.ru/lib/274/DOC029274577.pdf) |
 | **Ochrona ESD** | TPD1E10B06DPYR (TI) | 0402 | — | — | Ochrona linii ładowania i USB, po jednej diodzie na linię | [TPD1E10B06 Datasheet](https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf) |
-
